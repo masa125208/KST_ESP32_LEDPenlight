@@ -52,7 +52,7 @@ ECHONET Liteとは家庭やビルにある危機をネットワーク経由で�
 
  ・ ECHONET Lite照明機器操作アプリ『ライトコントローラー』について
 
-ECHONET Lite規格に対応したLED照明などを操作するためのAndroidアプリをAndroid studio laude Codeとバイブコーディングで作成した。このアプリではLED照明のON, OFF、明るさの変更、色の変更（自由、プリセット）が選べるようになっている。
+ECHONET Lite規格に対応したLED照明などを操作するためのAndroidアプリをAndroid studio Claude Codeとバイブコーディングで作成した。このアプリではLED照明のON, OFF、明るさの変更、色の変更（自由、プリセット）が選べるようになっている。
 
 [https://github.com/masa125208/KST_ESP32_LEDPenlight](https://github.com/masa125208/KST_ESP32_LEDPenlight)
 
