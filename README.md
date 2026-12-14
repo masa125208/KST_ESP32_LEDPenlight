@@ -66,10 +66,6 @@ ECHONET Lite規格に対応したLED照明などを操作するためのAndroid�
 
 4,参考文献                                   
 
-・この研究に関係するプログラムなどを記載しているGitHub
-
- [https://github.com/masa125208/KST_ESP32_LEDPenlight](https://github.com/masa125208/KST_ESP32_LEDPenlight)
-
 ・ Seeed Studio XIAO ESP32C6 入門ガイドより
 
  [https://wiki.seeedstudio.com/ja/xiao_esp32c6_getting_started/](https://wiki.seeedstudio.com/ja/xiao_esp32c6_getting_started/)
