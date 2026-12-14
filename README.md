@@ -2,11 +2,11 @@ ECHONET Liteを用いたLEDペンライト回路作成および操作アプリ�
 
 直感的なUI作成やデバイス間処理の改善について
 
-1.目的                                     
+1.目的
 
  課題研究にてスマートハウスを活用した実習カリキュラム作成をしている班からの依頼 によりESP32C6を使用したECHONET Lite規格に対応させる無線操作可能を目的としたペンライトを作成することとなった。
 
-2.概要                                     
+2.概要
 
 ペンライトについて
 
@@ -44,7 +44,7 @@ LEDとしてコンパクトさやデータラインの少なさを考え WS2812B
 
  また、HTTPサーバー機能を実装し、/api/status（状態取得）、/api/power（電源ON/OFF）、/api/colorIndex（プリセット色選択）、/api/color（RGB指定）、/api/effect（エフェクト選択）、/api/brightness（明るさ設定）などのAPIを記述した。Wi-Fi設定用API（/api/wifi/config 等）については、ペンライトのAP経由の接続時のみ変更を許可する制限を設けた。選択中の色・エフェクト・明るさ等の状態もメモリへ保存し、電源再投入後に前回状態から再開できるようにした。
 
-プログラムは約600行になったため、全体は下記GitHubに掲載しています。
+プログラムは約600行になったため、全体は下記GitHubに掲載しています。このリポジトリ内のCodeの中にあります
 
 [https://github.com/masa125208/KST_ESP32_LEDPenlight/blob/main/code/penlight_wifi_control.ino](https://github.com/masa125208/KST_ESP32_LEDPenlight/blob/main/code/penlight_wifi_control.ino)
 
@@ -54,19 +54,15 @@ ECHONET Lite規格に対応したLED照明などを操作するためのAndroid�
 
 [https://github.com/masa125208/KST_ESP32_LEDPenlight](https://github.com/masa125208/KST_ESP32_LEDPenlight)
 
-上記のGitHubにある.apkファイルを使用して実際にECHONET Lite規格に対応したLED照明などを操作できます。（二つありますがどちらも使用可能です）
+GitHubにある.apkファイルを使用して実際にECHONET Lite規格に対応したLED照明などを操作できます。（二つありますがどちらも使用可能です）
 
-3.成果・まとめ                                 
+3.成果・まとめ
 
 本研究では、Seeed XIAO ESP32C6とWS2812Bを用いたフルカラーLEDペンライト本体のファームウェアと、Android操作アプリケーションを試作した。ファームウェア側では、本体ボタン操作、Wi-Fi接続、HTTP APIによる遠隔制御、内蔵メモリによる状態保存を実装し、1台のペンライトに対してローカルネットワーク経由での発光制御を行える構成を示した。アプリケーション側では、デバイス探索とHTTP APIを介した操作機能を実装し、スマートフォンからペンライトの状態確認・制御を行う基本的な流れを構築した。
 
 これにより、手元操作とWi-Fi遠隔操作を併用できるペンライト制御のプロトタイプを実現した。一方で、現状は基本機能の実装段階であり、複数台ペンライトの同時同期制御、通信遅延や接続安定性の評価、外部ネットワーク利用時の認証・通信保護、バッテリー搭載時のバッテリーの安全性確保、UI/UXの改善などが今後の課題である。
 
-4.参考文献                                   
-
-・この研究に関係するプログラムなどを記載しているGitHub
-
- [https://github.com/masa125208/KST_ESP32_LEDPenlight](https://github.com/masa125208/KST_ESP32_LEDPenlight)
+4.参考文献
 
 ・ Seeed Studio XIAO ESP32C6 入門ガイドより
 
